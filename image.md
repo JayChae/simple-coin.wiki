@@ -10,4 +10,7 @@ home page
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/5f6acc1b-d28d-4f8c-a1b4-c4a09c27bc09" />
 
-<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/a5214c41-a3b3-45a3-afd5-5250b69b6204" />
+node structure
+
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/ee71ffa5-3caa-4b43-99d4-dda219e7bba2" />
+
