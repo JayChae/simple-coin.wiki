@@ -14,3 +14,8 @@ node structure
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/ee71ffa5-3caa-4b43-99d4-dda219e7bba2" />
 
+explorer
+
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/05d85944-5c1b-4f40-a347-672d875ef8d9" />
+
+
