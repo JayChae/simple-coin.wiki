@@ -18,4 +18,9 @@ explorer
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/05d85944-5c1b-4f40-a347-672d875ef8d9" />
 
+wallet
+
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/9242ae2c-2be1-4e14-aea8-b8436afa91bf" />
+
+
 
