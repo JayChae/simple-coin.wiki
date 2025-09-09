@@ -23,5 +23,7 @@ wallet
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/9242ae2c-2be1-4e14-aea8-b8436afa91bf" />
 
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/151fc668-0370-4ca3-b18f-e70e6305df2d" />
+
 
 
