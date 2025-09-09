@@ -17,6 +17,7 @@ node structure
 explorer
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/05d85944-5c1b-4f40-a347-672d875ef8d9" />
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/b97e6aa6-4332-4a80-a3dc-68273de2d294" />
 
 wallet
 
