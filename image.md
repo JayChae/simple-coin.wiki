@@ -34,6 +34,7 @@ wallet
 mempool & peers & mine
 <img width="987" height="1144" alt="image" src="https://github.com/user-attachments/assets/622fe360-a7a3-49b6-b20b-ddf78103eda3" />
 
+<img width="2381" height="1328" alt="image" src="https://github.com/user-attachments/assets/8ea2dea3-f1c4-42bc-b929-cdfdb1ca8b43" />
 
 
 
