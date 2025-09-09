@@ -19,11 +19,21 @@ explorer
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/05d85944-5c1b-4f40-a347-672d875ef8d9" />
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/b97e6aa6-4332-4a80-a3dc-68273de2d294" />
 
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/b86f67f2-cf20-4cc9-a72c-4875542a84a6" />
+
+
 wallet
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/9242ae2c-2be1-4e14-aea8-b8436afa91bf" />
 
 <img width="" height="" alt="image" src="https://github.com/user-attachments/assets/151fc668-0370-4ca3-b18f-e70e6305df2d" />
+
+<img width="" height="" alt="image" src="https://github.com/user-attachments/assets/5a299a08-b5b8-41b5-af90-b62fee206bf3" />
+
+
+mempool & peers & mine
+<img width="987" height="1144" alt="image" src="https://github.com/user-attachments/assets/622fe360-a7a3-49b6-b20b-ddf78103eda3" />
+
 
 
 
