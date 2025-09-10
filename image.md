@@ -57,3 +57,4 @@ mempool & peers & mine
 
 <img width="1549" height="766" alt="image" src="https://github.com/user-attachments/assets/113d06ce-d28e-4c85-82bb-30416141762c" />
 
+<img width="1148" height="807" alt="image" src="https://github.com/user-attachments/assets/f4752032-82eb-4cb2-ae41-49be9d9a311a" />
